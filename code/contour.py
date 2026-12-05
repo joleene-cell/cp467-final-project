@@ -23,14 +23,14 @@ def detect_contour(img):
             continue 
         p = cv2.arcLength(c, True)
 
-        approx = cv2.approxPolyDP(c, 0.02*p, True)          #approximate contour as polygon
-        if len(approx) ==4:                                 #document should have 4 corners
-            if not cv2.isContourConvex(approx):             #avoid bad concave shapes
-                continue
-            corners = approx.reshape(4, 2).astype(np.float32)
-            corners = order_corners(corners)
+        for epsilon in [0.02, 0.03, 0.04, 0.05]:            #different approx levels to handle irregular document edges 
+            approx = cv2.approxPolyDP(c, epsilon *p, True)  #simplify contour into polygon
 
-            return corners, edges 
+            if len(approx)==4:                              #check if polygon has 4 corners
+                if not cv2.isContourConvex(approx):         #ignore concave shapes
+                    continue
+                corners = approx.reshape(4,2).astype(np.float32)                            #convert 4 points into corner coordinates
+                return order_corners(corners), edges
         
     return None, edges                                      #if no document found 
  
@@ -57,7 +57,7 @@ if __name__ == "__main__":
             success+=1 
             print(f"{i}: contour detected")
             output= draw_corners(img, gt, color=(0,0,255))                              #gt in red
-            output = draw_corners(output, predicted, color=(0,255,0))                   # predicton = green
+            output = draw_corners(output, predicted, color=(0,255,0))                   #predicton = green
         
         cv2.imwrite(str(out/f"{i}_result.jpg"), output)
         cv2.imwrite(str(out/f"{i}_edges.jpg"), edges)
