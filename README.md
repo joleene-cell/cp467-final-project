@@ -44,22 +44,26 @@ The contour-based method is implemented in `code/contour.py`. It detects documen
 - Ignore contours smaller than 5% of the image area.
 - Use polygon approximation to identify four-sided document candidates.
 - Return the detected corners in TL, TR, BR, BL order.
-  The method was tuned using only the validation split. Qualitative outputs are saved as edge images and result images, where red represents the ground-truth boundary and green represents the predicted document boundary.
+
+The method was tuned using only the validation split. Qualitative outputs are saved as edge images and result images, where red represents the ground-truth boundary and green represents the predicted document boundary.
 
 ## Hough Method
 
-The Hough-based method is implemented in `code/hough.py`. It detects document boundaries using the following steps:
+The Hough-based method is implemented in `code/hough.py`. It detects document boundaries by identifying straight-line segments and calculating their intersections. The detection process consists of the following steps:
 
 - Convert the image to grayscale and apply Gaussian blur to reduce noise.
-- Use Canny edge detection to identify strong edges.
-- Apply morphological closing to connect small gaps in detected edges.
-- Use the probabilistic Hough line transform to detect straight line segments.
-- Filter and merge line segments that belong to the same document edge.
-- Group lines by similar orientations and identify approximately perpendicular pairs of document edges.
-- Calculate intersections between the selected lines to estimate the four document corners.
-- Score candidate quadrilaterals based on their geometry, edge support, and coverage to select the most suitable document boundary.
+- Use Canny edge detection with thresholds of 50 and 150 to identify edges.
+- Apply morphological closing using a 3x3 kernel for one iteration to connect small gaps in detected edges.
+- Use the probabilistic Hough line transform to detect potential document boundaries as line segments, with a threshold of 55, a minimum line length of 10% of the smaller image dimension, and a maximum gap of 30 pixels.
+- Filter out line segments that predominantly overlap the image borders to reduce interference from background edges.
+- Merge similar line segments based on their orientation and distance.
+- Group lines into two approximately perpendicular orientation families and select pairs of lines that could represent opposite document boundaries.
+- Calculate intersections between the selected line pairs to generate candidate quadrilaterals representing possible document boundaries.
+- Filter candidate quadrilaterals using geometric constraints, including convexity, area, minimum side length, and interior angles.
+- Score the remaining candidates based on area, separation between opposite sides, edge support, line-segment coverage, side lengths, and aspect ratio to select the most suitable document boundary.
 - Return the detected corners in TL, TR, BR, BL order.
-  The method was tuned using only the validation split. Qualitative outputs are saved as edge images and result images, where red represents the ground-truth boundary and green represents the predicted document boundary.
+
+The method was tuned using only the validation split. Qualitative outputs are saved as edge images and result images, where red represents the ground-truth boundary and green represents the predicted document boundary.
 
 ## Evaluation
 
