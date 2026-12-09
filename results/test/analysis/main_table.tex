@@ -1,0 +1,13 @@
+\begin{table}[h]
+\centering
+\begin{tabular}{lccccc}
+\hline
+index & frames & detection\_rate & correct\_rate (IoU>=0.9) & mean\_IoU (misses=0) & mean\_IoU (detected only) \\
+\hline
+contour & 480 & 0.494 [0.409, 0.575] & 0.479 [0.393, 0.561] & 0.476 [0.392, 0.556] & 0.965 [0.948, 0.977] \\
+hough & 480 & 0.829 [0.783, 0.874] & 0.471 [0.388, 0.551] & 0.609 [0.540, 0.674] & 0.735 [0.676, 0.786] \\
+\hline
+\end{tabular}
+\caption{Results on the test split.}
+\label{tab:main}
+\end{table}
