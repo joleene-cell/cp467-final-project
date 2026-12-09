@@ -1,0 +1,460 @@
+Processed image:  1
+Processed image:  2
+Processed image:  3
+Processed image:  4
+Processed image:  5
+Processed image:  6
+Processed image:  7
+Processed image:  8
+Processed image:  9
+Processed image:  10
+Processed image:  11
+Processed image:  12
+Processed image:  13
+Processed image:  14
+Processed image:  15
+Processed image:  16
+Processed image:  17
+Processed image:  18
+Processed image:  19
+Processed image:  20
+Processed image:  21
+Processed image:  22
+Processed image:  23
+Processed image:  24
+Processed image:  25
+Processed image:  26
+Processed image:  27
+Processed image:  28
+Processed image:  29
+Processed image:  30
+Processed image:  31
+Processed image:  32
+Processed image:  33
+Processed image:  34
+Processed image:  35
+Processed image:  36
+Processed image:  37
+Processed image:  38
+Processed image:  39
+Processed image:  40
+Processed image:  41
+Processed image:  42
+Processed image:  43
+Processed image:  44
+Processed image:  45
+Processed image:  46
+Processed image:  47
+Processed image:  48
+Processed image:  49
+Processed image:  50
+Processed image:  51
+Processed image:  52
+Processed image:  53
+Processed image:  54
+Processed image:  55
+Processed image:  56
+Processed image:  57
+Processed image:  58
+Processed image:  59
+Processed image:  60
+Processed image:  61
+Processed image:  62
+Processed image:  63
+Processed image:  64
+Processed image:  65
+Processed image:  66
+Processed image:  67
+Processed image:  68
+Processed image:  69
+Processed image:  70
+Processed image:  71
+Processed image:  72
+Processed image:  73
+Processed image:  74
+Processed image:  75
+Processed image:  76
+Processed image:  77
+Processed image:  78
+Processed image:  79
+Processed image:  80
+Processed image:  81
+Processed image:  82
+Processed image:  83
+Processed image:  84
+Processed image:  85
+Processed image:  86
+Processed image:  87
+Processed image:  88
+Processed image:  89
+Processed image:  90
+Processed image:  91
+Processed image:  92
+Processed image:  93
+Processed image:  94
+Processed image:  95
+Processed image:  96
+Processed image:  97
+Processed image:  98
+Processed image:  99
+Processed image:  100
+Processed image:  101
+Processed image:  102
+Processed image:  103
+Processed image:  104
+Processed image:  105
+Processed image:  106
+Processed image:  107
+Processed image:  108
+Processed image:  109
+Processed image:  110
+Processed image:  111
+Processed image:  112
+Processed image:  113
+Processed image:  114
+Processed image:  115
+Processed image:  116
+Processed image:  117
+Processed image:  118
+Processed image:  119
+Processed image:  120
+Processed image:  121
+Processed image:  122
+Processed image:  123
+Processed image:  124
+Processed image:  125
+Processed image:  126
+Processed image:  127
+Processed image:  128
+Processed image:  129
+Processed image:  130
+Processed image:  131
+Processed image:  132
+Processed image:  133
+Processed image:  134
+Processed image:  135
+Processed image:  136
+Processed image:  137
+Processed image:  138
+Processed image:  139
+Processed image:  140
+Processed image:  141
+Processed image:  142
+Processed image:  143
+Processed image:  144
+Processed image:  145
+Processed image:  146
+Processed image:  147
+Processed image:  148
+Processed image:  149
+Processed image:  150
+Processed image:  151
+Processed image:  152
+Processed image:  153
+Processed image:  154
+Processed image:  155
+Processed image:  156
+Processed image:  157
+Processed image:  158
+Processed image:  159
+Processed image:  160
+Processed image:  161
+Processed image:  162
+Processed image:  163
+Processed image:  164
+Processed image:  165
+Processed image:  166
+Processed image:  167
+Processed image:  168
+Processed image:  169
+Processed image:  170
+Processed image:  171
+Processed image:  172
+Processed image:  173
+Processed image:  174
+Processed image:  175
+Processed image:  176
+Processed image:  177
+Processed image:  178
+Processed image:  179
+Processed image:  180
+Processed image:  181
+Processed image:  182
+Processed image:  183
+Processed image:  184
+Processed image:  185
+Processed image:  186
+Processed image:  187
+Processed image:  188
+Processed image:  189
+Processed image:  190
+Processed image:  191
+Processed image:  192
+Processed image:  193
+Processed image:  194
+Processed image:  195
+Processed image:  196
+Processed image:  197
+Processed image:  198
+Processed image:  199
+Processed image:  200
+Processed image:  201
+Processed image:  202
+Processed image:  203
+Processed image:  204
+Processed image:  205
+Processed image:  206
+Processed image:  207
+Processed image:  208
+Processed image:  209
+Processed image:  210
+Processed image:  211
+Processed image:  212
+Processed image:  213
+Processed image:  214
+Processed image:  215
+Processed image:  216
+Processed image:  217
+Processed image:  218
+Processed image:  219
+Processed image:  220
+Processed image:  221
+
+=== SmartDoc Validation Results Contour Method ====
+Total Images:  221
+Successful Detections:  116
+Non-successful Detections:  105
+Success Rate of Detections:  52.488687782805435 %
+Difference of Corners:  9.265222030980834 PIXELS
+Average IoU:  0.5090128442865519
+Average Runtime:  0.0016364577636954994 SECONDS
+Hough Processed Image:  1
+Hough Processed Image:  2
+Hough Processed Image:  3
+Hough Processed Image:  4
+Hough Processed Image:  5
+Hough Processed Image:  6
+Hough Processed Image:  7
+Hough Processed Image:  8
+Hough Processed Image:  9
+Hough Processed Image:  10
+Hough Processed Image:  11
+Hough Processed Image:  12
+Hough Processed Image:  13
+Hough Processed Image:  14
+Hough Processed Image:  15
+Hough Processed Image:  16
+Hough Processed Image:  17
+Hough Processed Image:  18
+Hough Processed Image:  19
+Hough Processed Image:  20
+Hough Processed Image:  21
+Hough Processed Image:  22
+Hough Processed Image:  23
+Hough Processed Image:  24
+Hough Processed Image:  25
+Hough Processed Image:  26
+Hough Processed Image:  27
+Hough Processed Image:  28
+Hough Processed Image:  29
+Hough Processed Image:  30
+Hough Processed Image:  31
+Hough Processed Image:  32
+Hough Processed Image:  33
+Hough Processed Image:  34
+Hough Processed Image:  35
+Hough Processed Image:  36
+Hough Processed Image:  37
+Hough Processed Image:  38
+Hough Processed Image:  39
+Hough Processed Image:  40
+Hough Processed Image:  41
+Hough Processed Image:  42
+Hough Processed Image:  43
+Hough Processed Image:  44
+Hough Processed Image:  45
+Hough Processed Image:  46
+Hough Processed Image:  47
+Hough Processed Image:  48
+Hough Processed Image:  49
+Hough Processed Image:  50
+Hough Processed Image:  51
+Hough Processed Image:  52
+Hough Processed Image:  53
+Hough Processed Image:  54
+Hough Processed Image:  55
+Hough Processed Image:  56
+Hough Processed Image:  57
+Hough Processed Image:  58
+Hough Processed Image:  59
+Hough Processed Image:  60
+Hough Processed Image:  61
+Hough Processed Image:  62
+Hough Processed Image:  63
+Hough Processed Image:  64
+Hough Processed Image:  65
+Hough Processed Image:  66
+Hough Processed Image:  67
+Hough Processed Image:  68
+Hough Processed Image:  69
+Hough Processed Image:  70
+Hough Processed Image:  71
+Hough Processed Image:  72
+Hough Processed Image:  73
+Hough Processed Image:  74
+Hough Processed Image:  75
+Hough Processed Image:  76
+Hough Processed Image:  77
+Hough Processed Image:  78
+Hough Processed Image:  79
+Hough Processed Image:  80
+Hough Processed Image:  81
+Hough Processed Image:  82
+Hough Processed Image:  83
+Hough Processed Image:  84
+Hough Processed Image:  85
+Hough Processed Image:  86
+Hough Processed Image:  87
+Hough Processed Image:  88
+Hough Processed Image:  89
+Hough Processed Image:  90
+Hough Processed Image:  91
+Hough Processed Image:  92
+Hough Processed Image:  93
+Hough Processed Image:  94
+Hough Processed Image:  95
+Hough Processed Image:  96
+Hough Processed Image:  97
+Hough Processed Image:  98
+Hough Processed Image:  99
+Hough Processed Image:  100
+Hough Processed Image:  101
+Hough Processed Image:  102
+Hough Processed Image:  103
+Hough Processed Image:  104
+Hough Processed Image:  105
+Hough Processed Image:  106
+Hough Processed Image:  107
+Hough Processed Image:  108
+Hough Processed Image:  109
+Hough Processed Image:  110
+Hough Processed Image:  111
+Hough Processed Image:  112
+Hough Processed Image:  113
+Hough Processed Image:  114
+Hough Processed Image:  115
+Hough Processed Image:  116
+Hough Processed Image:  117
+Hough Processed Image:  118
+Hough Processed Image:  119
+Hough Processed Image:  120
+Hough Processed Image:  121
+Hough Processed Image:  122
+Hough Processed Image:  123
+Hough Processed Image:  124
+Hough Processed Image:  125
+Hough Processed Image:  126
+Hough Processed Image:  127
+Hough Processed Image:  128
+Hough Processed Image:  129
+Hough Processed Image:  130
+Hough Processed Image:  131
+Hough Processed Image:  132
+Hough Processed Image:  133
+Hough Processed Image:  134
+Hough Processed Image:  135
+Hough Processed Image:  136
+Hough Processed Image:  137
+Hough Processed Image:  138
+Hough Processed Image:  139
+Hough Processed Image:  140
+Hough Processed Image:  141
+Hough Processed Image:  142
+Hough Processed Image:  143
+Hough Processed Image:  144
+Hough Processed Image:  145
+Hough Processed Image:  146
+Hough Processed Image:  147
+Hough Processed Image:  148
+Hough Processed Image:  149
+Hough Processed Image:  150
+Hough Processed Image:  151
+Hough Processed Image:  152
+Hough Processed Image:  153
+Hough Processed Image:  154
+Hough Processed Image:  155
+Hough Processed Image:  156
+Hough Processed Image:  157
+Hough Processed Image:  158
+Hough Processed Image:  159
+Hough Processed Image:  160
+Hough Processed Image:  161
+Hough Processed Image:  162
+Hough Processed Image:  163
+Hough Processed Image:  164
+Hough Processed Image:  165
+Hough Processed Image:  166
+Hough Processed Image:  167
+Hough Processed Image:  168
+Hough Processed Image:  169
+Hough Processed Image:  170
+Hough Processed Image:  171
+Hough Processed Image:  172
+Hough Processed Image:  173
+Hough Processed Image:  174
+Hough Processed Image:  175
+Hough Processed Image:  176
+Hough Processed Image:  177
+Hough Processed Image:  178
+Hough Processed Image:  179
+Hough Processed Image:  180
+Hough Processed Image:  181
+Hough Processed Image:  182
+Hough Processed Image:  183
+Hough Processed Image:  184
+Hough Processed Image:  185
+Hough Processed Image:  186
+Hough Processed Image:  187
+Hough Processed Image:  188
+Hough Processed Image:  189
+Hough Processed Image:  190
+Hough Processed Image:  191
+Hough Processed Image:  192
+Hough Processed Image:  193
+Hough Processed Image:  194
+Hough Processed Image:  195
+Hough Processed Image:  196
+Hough Processed Image:  197
+Hough Processed Image:  198
+Hough Processed Image:  199
+Hough Processed Image:  200
+Hough Processed Image:  201
+Hough Processed Image:  202
+Hough Processed Image:  203
+Hough Processed Image:  204
+Hough Processed Image:  205
+Hough Processed Image:  206
+Hough Processed Image:  207
+Hough Processed Image:  208
+Hough Processed Image:  209
+Hough Processed Image:  210
+Hough Processed Image:  211
+Hough Processed Image:  212
+Hough Processed Image:  213
+Hough Processed Image:  214
+Hough Processed Image:  215
+Hough Processed Image:  216
+Hough Processed Image:  217
+Hough Processed Image:  218
+Hough Processed Image:  219
+Hough Processed Image:  220
+Hough Processed Image:  221
+
+=== Hough Validation Results ====
+Total Images:  221
+Successful Detections:  178
+Non-successful Detections:  43
+Success Rate of Detections:  80.54298642533936 %
+Difference of Corners:  55.88631698288275 PIXELS
+Average IoU:  0.597340419821664
+Average Runtime:  0.09636111302726388 SECONDS
