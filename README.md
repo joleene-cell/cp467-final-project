@@ -104,3 +104,5 @@ and OCR (SmartDoc)," ICDAR, 2015, doi: 10.1109/ICDAR.2015.7333943.
 
 [2] J. Chazalon, "smartdoc15-ch1-dataset," GitHub, v2.0.0.
 https://github.com/jchazalon/smartdoc15-ch1-dataset
+
+[3] OpenCV, “Structural Analysis and Shape Descriptors,” OpenCV. [Online]. Available: https://docs.opencv.org/3.4.2/d3/dc0/group__imgproc__shape.html 
